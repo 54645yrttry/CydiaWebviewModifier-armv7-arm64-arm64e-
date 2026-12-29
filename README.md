@@ -1,10 +1,10 @@
 # Cydia Webview Modifier
 
-Tweak to modify URL loaded in Cydia webviews
+Tweak to modify URL loaded in Cydia webviews (arm64+ and rootful/rootless)
 
 ## Usage
 
-Install the deb from the [latest release](https://github.com/LukeZGD/CydiaWebviewModifier/releases/latest), or from my repo: https://lukezgd.github.io/repo
+Modded version of Luke's original package (no idea why he never included rootful/rootless and arm64e+). Fuck Sileo, keep using Cydia.
 
 ## Available URLs
 
