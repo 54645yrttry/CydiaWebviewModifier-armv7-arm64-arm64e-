@@ -10,7 +10,6 @@ Modded version of Luke's original package (no idea why he never included rootful
 
 - `https://cydia.saurik.com` (default used by Cydia)
 - `http://cydia.saurik.com` (same as default but without HTTPS; useful if the certificate for `cydia.saurik.com` expires or HTTPS breaks)
-- `https://lukezgd.github.io/CydiaWebviewModifier` (sample mirror of `cydia.saurik.com`, useful as fallback if the server is down/unreachable, or for self-host setups)
 
 ## Default Settings
 
