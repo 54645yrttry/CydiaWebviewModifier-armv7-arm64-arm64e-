@@ -1,6 +1,6 @@
 # Cydia Webview Modifier
 
-Tweak to modify URL loaded in Cydia webviews (arm64+ and rootful/rootless)
+Tweak to modify URL loaded in Cydia webviews (armv7/arm64/arm64e + rootful/rootless)
 
 ## Usage
 
